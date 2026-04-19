@@ -1,0 +1,17 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="30" x2="700" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7EADB"/>
+      <stop offset="0.5" stop-color="#2F3141"/>
+      <stop offset="1" stop-color="#0B0D12"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="48" fill="url(#bg)"/>
+  <circle cx="400" cy="258" r="58" fill="#F9F1E6" fill-opacity="0.14"/>
+  <path d="M322 336L366 302H434L478 336L548 432L486 478L464 414V728H336V414L314 478L252 432L322 336Z" fill="#151922" fill-opacity="0.76" stroke="#FFF1DE" stroke-width="8"/>
+  <path d="M366 302C372 340 388 360 400 360C412 360 428 340 434 302" stroke="#E6C093" stroke-width="7" stroke-linecap="round"/>
+  <path d="M336 438C372 470 428 470 464 438" stroke="#E6C093" stroke-width="6" stroke-linecap="round"/>
+  <path d="M336 518C372 550 428 550 464 518" stroke="#E6C093" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="868" fill="#FFF3E2" font-size="44" text-anchor="middle" font-family="Georgia, serif">Blusa Renda Premium</text>
+  <text x="400" y="920" fill="#D8B27E" font-size="22" text-anchor="middle" font-family="Georgia, serif" letter-spacing="6">CRIATIVA STORE</text>
+</svg>

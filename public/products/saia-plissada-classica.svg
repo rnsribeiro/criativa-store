@@ -1,0 +1,20 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="60" x2="720" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3E7DA"/>
+      <stop offset="0.45" stop-color="#4A3144"/>
+      <stop offset="1" stop-color="#101016"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="48" fill="url(#bg)"/>
+  <circle cx="400" cy="262" r="60" fill="#F9F1E6" fill-opacity="0.15"/>
+  <rect x="320" y="332" width="160" height="62" rx="20" fill="#1C1520" fill-opacity="0.74" stroke="#F9E5CC" stroke-width="8"/>
+  <path d="M286 394H514L560 724C510 760 456 778 400 778C344 778 290 760 240 724L286 394Z" fill="#18131B" fill-opacity="0.74" stroke="#F9E5CC" stroke-width="8"/>
+  <path d="M304 412L340 726" stroke="#E4BE8A" stroke-width="6"/>
+  <path d="M352 412L374 744" stroke="#E4BE8A" stroke-width="6"/>
+  <path d="M400 412V756" stroke="#E4BE8A" stroke-width="6"/>
+  <path d="M448 412L426 744" stroke="#E4BE8A" stroke-width="6"/>
+  <path d="M496 412L460 726" stroke="#E4BE8A" stroke-width="6"/>
+  <text x="400" y="868" fill="#FFF3E2" font-size="44" text-anchor="middle" font-family="Georgia, serif">Saia Plissada Classica</text>
+  <text x="400" y="920" fill="#D8B27E" font-size="22" text-anchor="middle" font-family="Georgia, serif" letter-spacing="6">CRIATIVA STORE</text>
+</svg>

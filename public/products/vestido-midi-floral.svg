@@ -1,0 +1,18 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="680" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAD9C3"/>
+      <stop offset="0.55" stop-color="#3A2A2A"/>
+      <stop offset="1" stop-color="#0C0B0F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="48" fill="url(#bg)"/>
+  <circle cx="400" cy="278" r="68" fill="#F9F1E6" fill-opacity="0.18"/>
+  <path d="M400 320C430 320 454 292 454 258C454 224 430 196 400 196C370 196 346 224 346 258C346 292 370 320 400 320Z" stroke="#FFF3E2" stroke-width="8"/>
+  <path d="M332 362C356 338 370 330 400 330C430 330 444 338 468 362L515 714C472 748 436 766 400 766C364 766 328 748 285 714L332 362Z" fill="#1B1418" fill-opacity="0.72" stroke="#FFEAD1" stroke-width="8"/>
+  <path d="M320 450C357 480 442 480 480 450" stroke="#F5D6A8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M306 526C351 562 450 562 494 526" stroke="#F5D6A8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M294 605C347 646 454 646 506 605" stroke="#F5D6A8" stroke-width="7" stroke-linecap="round"/>
+  <text x="400" y="868" fill="#FFF3E2" font-size="44" text-anchor="middle" font-family="Georgia, serif">Vestido Midi Floral</text>
+  <text x="400" y="920" fill="#D8B27E" font-size="22" text-anchor="middle" font-family="Georgia, serif" letter-spacing="6">CRIATIVA STORE</text>
+</svg>

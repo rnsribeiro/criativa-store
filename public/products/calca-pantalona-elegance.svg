@@ -1,0 +1,17 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="104" y1="34" x2="700" y2="976" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6EADA"/>
+      <stop offset="0.5" stop-color="#30414A"/>
+      <stop offset="1" stop-color="#0C1114"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="48" fill="url(#bg)"/>
+  <rect x="310" y="260" width="180" height="70" rx="24" fill="#161C20" fill-opacity="0.8" stroke="#FFF0E0" stroke-width="8"/>
+  <path d="M338 330H462L500 780C466 800 432 810 400 810C368 810 334 800 300 780L338 330Z" fill="#131A1E" fill-opacity="0.86" stroke="#FFF0E0" stroke-width="8"/>
+  <path d="M400 330V780" stroke="#E2BC8A" stroke-width="6"/>
+  <path d="M332 560C352 574 372 582 400 582C428 582 448 574 468 560" stroke="#E2BC8A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M336 704C356 718 374 724 400 724C426 724 444 718 464 704" stroke="#E2BC8A" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="868" fill="#FFF3E2" font-size="42" text-anchor="middle" font-family="Georgia, serif">Calca Pantalona Elegance</text>
+  <text x="400" y="920" fill="#D8B27E" font-size="22" text-anchor="middle" font-family="Georgia, serif" letter-spacing="6">CRIATIVA STORE</text>
+</svg>

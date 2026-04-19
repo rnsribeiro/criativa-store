@@ -1,0 +1,24 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="690" y2="970" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7E8D8"/>
+      <stop offset="0.45" stop-color="#372640"/>
+      <stop offset="1" stop-color="#0A0910"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="48" fill="url(#bg)"/>
+  <circle cx="400" cy="252" r="58" fill="#F9F1E6" fill-opacity="0.14"/>
+  <path d="M348 312L400 282L452 312L500 396L462 430L440 380V730H360V380L338 430L300 396L348 312Z" fill="#160F1A" fill-opacity="0.78" stroke="#FFF0E0" stroke-width="8"/>
+  <path d="M328 442L288 742C344 788 382 804 400 804C418 804 456 788 512 742L472 442C448 468 426 480 400 480C374 480 352 468 328 442Z" fill="#140D17" fill-opacity="0.86" stroke="#FFF0E0" stroke-width="8"/>
+  <circle cx="354" cy="560" r="10" fill="#E3BC88"/>
+  <circle cx="400" cy="536" r="10" fill="#E3BC88"/>
+  <circle cx="446" cy="560" r="10" fill="#E3BC88"/>
+  <circle cx="336" cy="636" r="10" fill="#E3BC88"/>
+  <circle cx="384" cy="618" r="10" fill="#E3BC88"/>
+  <circle cx="432" cy="636" r="10" fill="#E3BC88"/>
+  <circle cx="464" cy="704" r="10" fill="#E3BC88"/>
+  <circle cx="400" cy="712" r="10" fill="#E3BC88"/>
+  <circle cx="336" cy="704" r="10" fill="#E3BC88"/>
+  <text x="400" y="868" fill="#FFF3E2" font-size="42" text-anchor="middle" font-family="Georgia, serif">Vestido Festa Brilho</text>
+  <text x="400" y="920" fill="#D8B27E" font-size="22" text-anchor="middle" font-family="Georgia, serif" letter-spacing="6">CRIATIVA STORE</text>
+</svg>

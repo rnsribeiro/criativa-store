@@ -1,0 +1,16 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="30" x2="710" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4E8D7"/>
+      <stop offset="0.48" stop-color="#3D2F32"/>
+      <stop offset="1" stop-color="#0D0C10"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" rx="48" fill="url(#bg)"/>
+  <path d="M314 246L374 214H426L486 246L540 368L476 410L442 340V542H358V340L324 410L260 368L314 246Z" fill="#171419" fill-opacity="0.78" stroke="#FFF1DE" stroke-width="8"/>
+  <path d="M354 542H446L502 770C468 792 434 804 400 804C366 804 332 792 298 770L354 542Z" fill="#141116" fill-opacity="0.84" stroke="#FFF1DE" stroke-width="8"/>
+  <path d="M376 292L400 346L424 292" stroke="#E4BE8A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M342 618C380 636 420 636 458 618" stroke="#E4BE8A" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="868" fill="#FFF3E2" font-size="42" text-anchor="middle" font-family="Georgia, serif">Conjunto Alfaiataria Soft</text>
+  <text x="400" y="920" fill="#D8B27E" font-size="22" text-anchor="middle" font-family="Georgia, serif" letter-spacing="6">CRIATIVA STORE</text>
+</svg>
